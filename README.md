@@ -8,7 +8,7 @@ Google AIモード等で保存した会話ログ (HTML / MHTML) から質問と�
 
 ## 公式配布ページ・ダウンロード
 本ソフトウェアは以下のReleasesページから最新の `.zip` ファイルをダウンロードして解凍してください。
-* **ダウンロード (GitHub Releases)**: [https://github.com](https://github.com/bensoft-jp/AIChatConverter)
+* **ダウンロード (GitHub Releases)**: [https://github.com](https://github.com/bensoft-jp/AIChatConverter/releases)
 
 ## 動作環境・対応保存形式
 * **OS**: Windows 10 / 11 (64bit)
