@@ -7,8 +7,8 @@ Google AIモード等で保存した会話ログ (HTML / MHTML) から質問と�
 * **軽量化と快適な閲覧**: 数MB〜数十MBに膨らんだ元のHTMLから必要なテキスト・画像・リンクのみを取り出し、軽快に動作する単一HTMLへ変換します。
 
 ## 公式配布ページ・ダウンロード
-本ソフトウェアは以下の公式配布ページから最新の `.zip` ファイルをダウンロードして解凍してください。
-* **GitHub (公式リポジトリ / Releases)**: https://github.com
+本ソフトウェアは以下のReleasesページから最新の `.zip` ファイルをダウンロードして解凍してください。
+* **ダウンロード (GitHub Releases)**: [https://github.com](https://github.com/bensoft-jp/AIChatConverter)
 
 ## 動作環境・対応保存形式
 * **OS**: Windows 10 / 11 (64bit)
@@ -46,6 +46,5 @@ Google AIモード等で保存した会話ログ (HTML / MHTML) から質問と�
 ---
 *本ソフトウェアには Microsoft .NET ランタイム (MIT License / Copyright (c) .NET Foundation and Contributors) が含まれています。*
 
-Official Site (GitHub): https://github.com/bensoft-jp/AIChatConverter  
 Author: BenSoft   
 Version: 001.20261218   
